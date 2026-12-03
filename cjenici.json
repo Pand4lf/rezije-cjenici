@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "provjereno": "2026-11-22T17:56",
+    "provjereno": "2026-12-03T13:28",
     "napomena": "Provjereni cjenici za Grad Zagreb (HEP, Međimurje-plin na području Gradske plinare Zagreb, ViO). Iznosi bez PDV-a osim fiksnog dijela vode. Format: aplikacija Režije.",
     "cjenici": [
         {
@@ -146,7 +146,7 @@
             "naziv": "ViO – cjenik vodnih usluga, Grad Zagreb",
             "usluga": "VODA",
             "url": "https://www.vio.hr/usluge/cjenik-vodnih-usluga/1517",
-            "uzorak": "UserDocsImages/usluge/[^\"']*Zagreb[^\"']*"
+            "uzorak": "UserDocsImages/[^\"']*Zagreb[^\"']*"
         }
     ]
 }
